@@ -1,0 +1,20 @@
+# Ignore Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.db
+*.sqlite3
+
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore model files
+app/models/*.pkl
+
+# Ignore OS / IDE stuff
+.DS_Store
+.idea/
+.vscode/
