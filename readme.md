@@ -1,11 +1,15 @@
-# ✉️ AI-Powered Email Autocomplete Chrome Extension
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-blue.svg" alt="Python Badge"/>
+  <img src="https://img.shields.io/badge/Backend-FastAPI-009688.svg" alt="FastAPI Badge"/>
+  <img src="https://img.shields.io/badge/Frontend-Chrome_Extension-orange.svg" alt="Chrome Extension Badge"/>
+  <img src="https://img.shields.io/badge/License-MIT-lightgrey.svg" alt="License Badge"/>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
-![FastAPI](https://img.shields.io/badge/Backend-FastAPI-green.svg)
-![Chrome Extension](https://img.shields.io/badge/Frontend-Chrome_Extension-orange.svg)
-![License](https://img.shields.io/badge/License-MIT-lightgrey.svg)
+<h1 align="center">✉️ AI-Powered Email Autocomplete Chrome Extension</h1>
 
-> 🚀 Boost your email writing flow — get smart AI-powered autocomplete suggestions as you type!
+<p align="center">
+  🚀 Boost your email writing flow — get smart AI-powered autocomplete suggestions as you type!
+</p>
 
 ---
 
@@ -181,14 +185,6 @@ __pycache__/
 
 ---
 
-## 💡 Credits
-
-Developed with ❤️ by **Samarth Bhandavale**
-AI model trained using **FinePersonas Email Dataset** for natural predictive text behavior.
-Built for productivity. Powered by open-source AI ⚙️
-
----
-
 ## 🪄 License
 
 This project is licensed under the **MIT License**.
@@ -215,13 +211,4 @@ If you’d like to improve the model or the UI:
 4. Push to your branch and open a **Pull Request** 🚀
 
 ---
-
-## 📫 Contact
-
-For queries or collaborations:
-📧 **[samarth.bhandavale@gmail.com](mailto:samarth.bhandavale@gmail.com)**
-🌐 [GitHub Profile](https://github.com/YOUR_USERNAME)
-
----
-
 ```
